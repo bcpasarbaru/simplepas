@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIMPLE PAS - Bea Cukai Pasar Baru</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --biru-tua: #002D5E;
+            --kuning-emas: #FFD700;
+            --biru-download: #4682B4;
+            --putih: #ffffff;
+            --abu-bg: #f4f7f9;
+            --merah-aksi: #c0392b;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, sans-serif; }
+        body { background-color: #d1d8e0; color: #333; line-height: 1.5; }
+        .container { max-width: 550px; margin: 0 auto; background: var(--putih); min-height: 100vh; box-shadow: 0 0 30px rgba(0,0,0,0.2); }
+
+        header { background: var(--biru-tua); color: var(--putih); text-align: center; padding: 30px 20px; border-bottom: 5px solid var(--kuning-emas); }
+        .logo { width: 85px; height: auto; margin-bottom: 12px; filter: drop-shadow(0px 2px 4px rgba(0,0,0,0.3)); }
+        header h1 { font-size: 20px; margin-bottom: 5px; color: var(--kuning-emas); text-transform: uppercase; }
+        header p { font-size: 12px; opacity: 0.9; }
+
+        .content { padding: 15px; }
+
+        .profile-box { background: #f8fafc; border-left: 5px solid var(--biru-tua); padding: 15px; border-radius: 4px; margin-bottom: 20px; font-size: 13px; color: #2c3e50; border-top: 1px solid #eee; border-right: 1px solid #eee; border-bottom: 1px solid #eee; }
+
+        h2 { font-size: 15px; color: var(--biru-tua); margin: 25px 0 10px; border-bottom: 2px solid #eee; padding-bottom: 5px; display: flex; align-items: center; gap: 8px; text-transform: uppercase; }
+
+        .btn { display: flex; align-items: center; justify-content: center; gap: 10px; background: var(--biru-tua); color: white; padding: 12px; margin-bottom: 8px; border-radius: 6px; text-decoration: none; transition: 0.3s; font-weight: 600; font-size: 13px; border: none; width: 100%; text-align: center; }
+        .btn:hover { background: #001f42; transform: translateY(-1px); }
+        .btn-download { background: var(--biru-download); }
+        .btn-email { background: var(--merah-aksi); }
+        .btn-outline { background: transparent; color: var(--biru-tua); border: 1.5px solid var(--biru-tua); }
+        .btn-outline:hover { background: var(--biru-tua); color: white; }
+
+        .card { background: #fdfdfd; border: 1px solid #e0e0e0; padding: 12px; border-radius: 6px; margin-bottom: 10px; font-size: 12.5px; text-align: justify; }
+
+        details { background: #fff; border: 1px solid #eee; padding: 10px; border-radius: 6px; margin-bottom: 8px; }
+        summary { font-weight: 600; cursor: pointer; color: var(--biru-tua); font-size: 13px; outline: none; }
+        .details-content { padding-top: 12px; font-size: 12px; color: #444; border-top: 1px solid #f5f5f5; margin-top: 8px; }
+        .details-content ul, .details-content ol { padding-left: 18px; }
+        .details-content li { margin-bottom: 6px; }
+
+        .help-container { background: #f0f4f8; border: 1px solid #d1dce5; border-radius: 10px; padding: 15px; margin-top: 25px; text-align: center; }
+        .btn-livechat { background: #27ae60 !important; } 
+        .btn-bravo { background: #e67e22 !important; }
+
+        .instansi-list { list-style: none; padding: 0; margin-top: 10px; }
+        .instansi-list li { background: #f9f9f9; padding: 8px 12px; border-radius: 4px; margin-bottom: 4px; font-size: 11px; display: flex; justify-content: space-between; border: 1px solid #eee; }
+        .instansi-name { font-weight: bold; color: var(--biru-tua); }
+
+        .social-container { display: flex; justify-content: center; gap: 12px; margin: 20px 0; }
+        .social-icon { width: 38px; height: 38px; background: var(--biru-tua); color: white; display: flex; align-items: center; justify-content: center; border-radius: 50%; text-decoration: none; font-size: 18px; }
+
+        .label-blue { color: #2980b9; font-weight: bold; margin-top: 10px; display: block; border-bottom: 1px dashed #ccc; padding-bottom: 2px; margin-bottom: 5px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <img src="Logo BC Pasbar.jpeg" alt="Logo Bea Cukai" class="logo">
+        <h1>SIMPLE PAS</h1>
+        <p>Sistem Informasi Manajemen Permohonan Layanan Efisien</p>
+        <p><b>KPPBC TMP C Kantor Pos Pasar Baru</b></p>
+    </header>
+
+    <div class="content">
+        
+        <div class="profile-box">
+            <b>Profil:</b> Bea Cukai Pasar Baru merupakan instansi vertikal di bawah Direktorat Jenderal Bea dan Cukai, Kementerian Keuangan RI. Kantor ini secara khusus menangani pengawasan dan pelayanan barang kiriman melalui PT Pos Indonesia.
+        </div>
+
+        <h2><i class="fas fa-search"></i> Tracking & Aturan</h2>
+        <a href="https://old.beacukai.go.id/websitenewV2/barangkiriman" target="_blank" class="btn"><i class="fas fa-truck"></i> Lacak Barang Kiriman</a>
+        <a href="https://sites.google.com/view/silatpasbar/faq" target="_blank" class="btn"><i class="fas fa-question-circle"></i> FAQ Barang Kiriman</a>
+        <a href="https://peraturan.beacukai.go.id/" target="_blank" class="btn btn-outline"><i class="fas fa-gavel"></i> Portal Peraturan Bea Cukai</a>
+
+        <h2><i class="fas fa-mobile-alt"></i> Layanan IMEI</h2>
+        <a href="https://sites.google.com/view/silatpasbar/layanan-imei/registrasi-imei" target="_blank" class="btn btn-outline">Registrasi IMEI</a>
+        <a href="https://old.beacukai.go.id/websitenewV2/register-imei.html" target="_blank" class="btn btn-outline">Cek Status Registrasi</a>
+        <a href="https://customspedia.com/kalkulator-imei-bea-cukai/" target="_blank" class="btn btn-outline"><i class="fas fa-calculator"></i> Kalkulator IMEI</a>
+
+        <!-- NPD Section -->
+        <h2><i class="fas fa-file-invoice"></i> Nota Permintaan Dokumen (NPD)</h2>
+        <div class="card">
+            <b>Mekanisme Penyelesaian:</b><br>
+            Penyelesaian impor barang kiriman dibedakan berdasarkan nilai barang dan jenis penerima. FOB s.d USD 1.500 menggunakan CN. Di atas USD 1.500 (perorangan) menggunakan PIBK. Untuk <b>badan usaha</b> menggunakan PIB. Importir dapat memilih PIB/PIBK meskipun di bawah USD 1.500.
+        </div>
+        <details>
+            <summary>A. Hasil Transaksi</summary>
+            <div class="details-content">
+                <b>Siapkan dokumen:</b>
+                <ul>
+                    <li>Invoice</li>
+                    <li>Bukti Bayar</li>
+                    <li>Link Pembelian</li>
+                    <li>NPWP</li>
+                </ul>
+                <a href="mailto:halopos@posindonesia.co.id" class="btn btn-email" style="margin-top:10px;"><i class="fas fa-paper-plane"></i> Kirim ke halopos@posindonesia.co.id</a>
+            </div>
+        </details>
+        <details>
+            <summary>B. Bukan Hasil Transaksi</summary>
+            <div class="details-content">
+                <b class="label-blue">1. Pekerja Migran Indonesia (PMI)</b>
+                <ul>
+                    <li>Kartu BP2MI aktif atau Tanda Lapor Diri Peduli WNI.</li>
+                    <li>Paspor Aktif & KTP.</li>
+                </ul>
+                <b class="label-blue">2. Barang Pindahan</b>
+                <ul>
+                    <li>Tinggal minimal 12 bulan di LN.</li>
+                    <li>Surat Keterangan Pindah (KBRI/KJRI/KDEI).</li>
+                    <li>Surat Perjanjian Kerja / Ijazah.</li>
+                    <li>Tiket/Boarding Pass (Max 3 bulan kedatangan).</li>
+                    <li>Passport, KTP, dan Customs Declaration.</li>
+                </ul>
+                <b class="label-blue">3. Hadiah/Penghargaan Lomba</b>
+                <ul>
+                    <li>Bukti resmi keikutsertaan lomba.</li>
+                    <li>Max 1 buah medali/trofi/plakat/lencana/sejenis.</li>
+                    <li>Max 1 buah barang hadiah lainnya.</li>
+                </ul>
+                <a href="Official Assesment 2026.docx" class="btn btn-download" style="margin-top:10px;"><i class="fas fa-file-word"></i> Form Official Assessment (OA)</a>
+                <a href="mailto:halopos@posindonesia.co.id" class="btn btn-email"><i class="fas fa-paper-plane"></i> Kirim ke halopos@posindonesia.co.id</a>
+            </div>
+        </details>
+
+        <!-- Fasilitas -->
+        <h2><i class="fas fa-star"></i> Fasilitas</h2>
+        <details>
+            <summary>Rincian Fasilitas Impor</summary>
+            <div class="details-content">
+                <p>• Barang Kiriman Jemaah Haji</p>
+                <p>• Barang Penghargaan / Hadiah (Sesuai ketentuan lomba)</p>
+                <p>• Barang Pindahan (Sesuai persyaratan NPD)</p>
+                <p>• Barang PMI (Sesuai persyaratan NPD)</p>
+                <p>• Fasilitas Penelitian dan Pengembangan Ilmu Pengetahuan</p>
+                <p>• Barang Konsulat / Perwakilan Negara</p>
+                <hr style="margin:10px 0; border:0; border-top:1px solid #eee;">
+                <b class="label-blue">Fasilitas Re-impor</b>
+                <p>Pemasukan kembali barang asal Indonesia (retur/perbaikan). Harus terbukti berasal dari Indonesia. Umumnya tidak dikenakan bea masuk.</p>
+                <a href="mailto:halopos@posindonesia.co.id" class="btn btn-email" style="margin-top:10px;"><i class="fas fa-upload"></i> Upload Syarat Fasilitas</a>
+            </div>
+        </details>
+
+        <!-- Sanggah & Penyelesaian -->
+        <h2><i class="fas fa-balance-scale"></i> Sanggah & Penyelesaian</h2>
+        <details>
+            <summary>1. Pembetulan SPPBMCP</summary>
+            <div class="details-content">
+                <p>Perbaikan tagihan atas kesalahan tulis/hitung/penerapan aturan (Maks 15 hari sejak terbit SPPBMCP. Penyelesaian 7 hari kerja).</p>
+                
+                <b class="label-blue">A. Pembetulan Nilai Pabean</b>
+                <ul>
+                    <li>Form Permohonan Pembetulan.</li>
+                    <li>Invoice & Bukti Transaksi lengkap (termasuk ongkir).</li>
+                    <li>Bukti Bayar tervalidasi (Paypal/Transfer Bank).</li>
+                    <li>Link pembelian & NPWP/KTP.</li>
+                </ul>
+
+                <b class="label-blue">B. Pembetulan Tarif PPh</b>
+                <ul><li>Form Permohonan Pembetulan, NPWP, dan KTP.</li></ul>
+
+                <b class="label-blue">C. Pembetulan Barang Pindahan</b>
+                <ul>
+                    <li>Syarat Barang Pindahan lengkap & Form Pembetulan.</li>
+                    <li><i>Catatan: Nama paket harus sesuai dengan Nama di Surat KBRI.</i></li>
+                </ul>
+
+                <b class="label-blue">D. Pembetulan Barang PMI</b>
+                <ul>
+                    <li>Kartu BP2MI / Peduli WNI, Paspor, KTP, & Form Pembetulan.</li>
+                    <li><i>Catatan: Nama paket harus sesuai dengan Nama di Kartu BP2MI.</i></li>
+                </ul>
+
+                <a href="Permohonan Pembetulan SPPBMCP 2026.docx" class="btn btn-download" style="margin-top:10px;"><i class="fas fa-file-word"></i> Form Pembetulan</a>
+                <a href="mailto:halopos@posindonesia.co.id" class="btn btn-email"><i class="fas fa-envelope"></i> Upload Dokumen Pembetulan</a>
+            </div>
+        </details>
+        <details>
+            <summary>2. Keberatan (Siap Tanding)</summary>
+            <div class="details-content">
+                <p>Upaya penolakan atas penetapan (BM/Pajak) jika dinilai tidak sesuai data sebenarnya (Maks 60 hari sejak penetapan).</p>
+                <p style="color:var(--merah-aksi); font-weight:bold; margin-bottom:10px;">Syarat: Wajib melunasi tagihan SPPBMCP atau meletakkan jaminan sejumlah tagihan.</p>
+                <a href="https://siaptanding.beacukai.go.id/pengajuan" target="_blank" class="btn btn-outline"><i class="fas fa-gavel"></i> Situs SIAP TANDING</a>
+            </div>
+        </details>
+        <details>
+            <summary>3. Pengembalian Jaminan</summary>
+            <div class="details-content">
+                <p>Pengembalian uang jaminan yang sebelumnya dibayarkan saat proses keberatan atau penetapan yang belum selesai.</p>
+                <ol style="margin-bottom:10px;">
+                    <li>Isi, tanda tangan & meterai pada surat permohonan.</li>
+                    <li>Lampirkan KTP & Foto halaman depan Buku Tabungan.</li>
+                </ol>
+                <a href="Permohonan Pengembalian Penerimaan Negara.docx" class="btn btn-download"><i class="fas fa-file-word"></i> Form Pengembalian Jaminan</a>
+                <a href="mailto:halopos@posindonesia.co.id" class="btn btn-email"><i class="fas fa-paper-plane"></i> Kirim Berkas ke halopos@posindonesia.co.id</a>
+            </div>
+        </details>
+
+        <!-- Lartas -->
+        <h2><i class="fas fa-shield-alt"></i> Larangan & Pembatasan</h2>
+        <details>
+            <summary>SPBL (Lartas) & Pengeluaran Sebagian</summary>
+            <div class="details-content">
+                <b class="label-blue">SPBL (Lartas)</b>
+                <p>Penuhi izin instansi terkait (Karantina, BPOM, Kemendag, Kemenkes, Polri, dll).</p>
+                <a href="https://insw.go.id/intr" target="_blank" class="btn btn-outline" style="margin-bottom:10px;"><i class="fas fa-search"></i> Cek Aturan Lartas (INSW)</a>
+                
+                <b class="label-blue">Pengeluaran Barang Sebagian</b>
+                <p>Proses pengeluaran barang yang sudah memenuhi ketentuan, sementara sisa isi paket masih ditahan (Lartas/Pajak).</p>
+                <a href="Permohonan Pengeluaran Sebagian.docx" class="btn btn-download" style="margin-bottom:10px;"><i class="fas fa-file-word"></i> Form Pengeluaran Sebagian</a>
+                
+                <a href="mailto:halopos@posindonesia.co.id" class="btn btn-email"><i class="fas fa-upload"></i> Kirim Berkas ke halopos@posindonesia.co.id</a>
+            </div>
+        </details>
+        <details>
+            <summary>Re-ekspor Barang</summary>
+            <div class="details-content">
+                <p>Pengiriman kembali barang ke luar negeri karena barang tidak sesuai atau tidak dapat diproses izinnya.</p>
+                <a href="Permohonan Re-Ekspor.docx" class="btn btn-download" style="margin-top:10px;"><i class="fas fa-file-word"></i> Form Re-Ekspor</a>
+                <a href="mailto:halopos@posindonesia.co.id" class="btn btn-email"><i class="fas fa-paper-plane"></i> Upload Form Re-Ekspor</a>
+            </div>
+        </details>
+
+        <!-- Help Section -->
+        <div class="help-container">
+            <h3 style="font-size:13px; color:var(--biru-tua); margin-bottom:12px;">PUSAT BANTUAN</h3>
+            <a href="https://linktr.ee/bravobeacukai" target="_blank" class="btn btn-bravo"><i class="fas fa-headset"></i> Bravo Bea Cukai (Linktree)</a>
+            <a href="https://webchat-dk.beacukai.go.id/live-chat" target="_blank" class="btn btn-livechat"><i class="fas fa-comments"></i> Live Chat Bea Cukai</a>
+        </div>
+
+        <div class="social-container">
+            <a href="https://www.instagram.com/beacukaipasarbaru/" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="https://x.com/bcpasarbaru" class="social-icon"><i class="fab fa-x-twitter"></i></a>
+            <a href="https://www.tiktok.com/@bcpasarbaru" class="social-icon"><i class="fab fa-tiktok"></i></a>
+            <a href="mailto:bcpasarbaru@customs.go.id" class="social-icon"><i class="fas fa-envelope"></i></a>
+        </div>
+
+        <ul class="instansi-list">
+            <li><span class="instansi-name">BPOM</span> <span>1500-533</span></li>
+            <li><span class="instansi-name">Kemenkes</span> <span>1500-567</span></li>
+            <li><span class="instansi-name">Kemendag</span> <span>(021) 3841961</span></li>
+            <li><span class="instansi-name">HaloPos</span> <span>1500-161</span></li>
+            <li><span class="instansi-name">Karantina</span> <span>+62 21 4753182</span></li>
+        </ul>
+
+    </div>
+
+    <footer style="text-align: center; font-size: 10px; padding: 20px; color: #888; background: #f9f9f9; border-top: 1px solid #eee;">
+        &copy; 2026 KPPBC TMP C Kantor Pos Pasar Baru <br>
+        SIMPLE PAS - Sistem Informasi Manajemen Permohonan Layanan Efisien
+    </footer>
+</div>
+
+</body>
+</html>
